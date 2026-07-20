@@ -168,6 +168,10 @@ function handleBackspace(event){
     }
 }
 document.addEventListener("keydown",handleBackspace);
+const resetGame = document.querySelector(".reset");
+resetGame.addEventListener("click", function(){
+    location.reload();
+});
 
 window.onload = function () {
     generateInput();
